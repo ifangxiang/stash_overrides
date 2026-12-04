@@ -4,7 +4,6 @@ rules: #!replace
 - GEOSITE,openai,JMS
 - GEOSITE,google,JMS
 - GEOIP,google,JMS
-- GEOIP,openai,JMS
 # 提供给有UTUN4的特殊规则
 - DOMAIN-SUFFIX,meta.com,JMS
 - DOMAIN-SUFFIX,meta.ai,JMS
@@ -1503,17 +1502,17 @@ rules: #!replace
 - IP-CIDR,172.16.0.0/12,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT
   # Google IP 段（应对已解析成 IP 的请求，如 Proxifier/Go 直连）
-  - IP-CIDR,8.8.8.8/32,JMS,no-resolve
-  - IP-CIDR,8.8.4.4/32,JMS,no-resolve
-  - IP-CIDR,142.250.0.0/15,JMS,no-resolve
-  - IP-CIDR,172.217.0.0/16,JMS,no-resolve
-  - IP-CIDR,173.194.0.0/16,JMS,no-resolve
-  - IP-CIDR,216.58.192.0/19,JMS,no-resolve
-  - IP-CIDR,64.233.160.0/19,JMS,no-resolve
-  - IP-CIDR,74.125.0.0/16,JMS,no-resolve
-  - IP-CIDR,108.177.0.0/17,JMS,no-resolve
-  - IP-CIDR,209.85.128.0/17,JMS,no-resolve
-  - IP-CIDR,66.102.0.0/20,JMS,no-resolve
+- IP-CIDR,8.8.8.8/32,JMS,no-resolve
+- IP-CIDR,8.8.4.4/32,JMS,no-resolve
+- IP-CIDR,142.250.0.0/15,JMS,no-resolve
+- IP-CIDR,172.217.0.0/16,JMS,no-resolve
+- IP-CIDR,173.194.0.0/16,JMS,no-resolve
+- IP-CIDR,216.58.192.0/19,JMS,no-resolve
+- IP-CIDR,64.233.160.0/19,JMS,no-resolve
+- IP-CIDR,74.125.0.0/16,JMS,no-resolve
+- IP-CIDR,108.177.0.0/17,JMS,no-resolve
+- IP-CIDR,209.85.128.0/17,JMS,no-resolve
+- IP-CIDR,66.102.0.0/20,JMS,no-resolve
 - GEOIP,CN,DIRECT,no-resolve
 - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
 - MATCH,DIRECT
