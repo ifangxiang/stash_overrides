@@ -5,6 +5,20 @@ rules: #!replace
 - GEOSITE,google,JMS
 - GEOIP,google,JMS
 - GEOIP,openai,JMS
+# Google IP 段（GEOIP,google 不被 Stash 支持，改用 IP-CIDR）
+- IP-CIDR,8.8.8.8/32,JMS,no-resolve
+- IP-CIDR,8.8.4.4/32,JMS,no-resolve
+- IP-CIDR,142.250.0.0/15,JMS,no-resolve
+- IP-CIDR,172.217.0.0/16,JMS,no-resolve
+- IP-CIDR,173.194.0.0/16,JMS,no-resolve
+- IP-CIDR,216.58.192.0/19,JMS,no-resolve
+- IP-CIDR,64.233.160.0/19,JMS,no-resolve
+- IP-CIDR,74.125.0.0/16,JMS,no-resolve
+- IP-CIDR,108.177.0.0/17,JMS,no-resolve
+- IP-CIDR,209.85.128.0/17,JMS,no-resolve
+- IP-CIDR,66.102.0.0/20,JMS,no-resolve
+- IP-CIDR,72.14.192.0/18,JMS,no-resolve
+- IP-CIDR,216.239.32.0/19,JMS,no-resolve
 # 提供给有UTUN4的特殊规则
 - DOMAIN-SUFFIX,meta.com,JMS
 - DOMAIN-SUFFIX,meta.ai,JMS
